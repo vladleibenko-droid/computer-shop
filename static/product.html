@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ноутбук Aurum 15: описание, характеристики и цена.">
+  <title>Ноутбук Aurum 15</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/currency.js" defer></script>
+  <script src="js/server-product.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="Логотип магазина, переход на главную" width="48" height="48">
+      </a>
+      <nav aria-label="Основное меню">
+        <ul class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="product.html" aria-current="page">Товар</a></li>
+          <li><a href="compare.html">Сравнение</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li id="account-menu"><a href="auth.html">Вход / Регистрация</a></li>
+          <li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / <span>Ноутбук Aurum 15</span>
+    </nav>
+    <article class="product">
+      <img src="images/aurum15.webp" alt="Ноутбук Aurum 15 — фото товара" width="400" height="300">
+      <div>
+        <h1>Ноутбук Aurum 15</h1>
+        <p>Универсальный ноутбук для учёбы и офисной работы: лёгкий корпус, яркий матовый экран и аккумулятор на целый рабочий день.</p>
+        <p class="price big" data-price-rub="62990">62 990 ₽</p>
+        <p><span class="badge">В наличии</span></p>
+        <div class="currency" hidden>
+          <label for="currency">Показывать цены в</label>
+          <select id="currency" name="currency">
+            <option value="RUB">рублях (₽)</option>
+            <option value="USD">долларах ($)</option>
+            <option value="EUR">евро (€)</option>
+            <option value="CNY">юанях (¥)</option>
+          </select>
+          <p id="rates-status" class="status" role="status"></p>
+          <button class="btn btn-alt" id="rates-retry" type="button" hidden>Повторить</button>
+        </div>
+        <p>
+          <button class="btn" type="button">В корзину</button>
+          <a class="btn btn-alt" href="compare.html">Сравнить</a>
+        </p>
+      </div>
+      <section class="specs" aria-labelledby="spec-title">
+        <h2 id="spec-title">Характеристики</h2>
+        <dl>
+          <div><dt>Процессор</dt><dd>Intel Core i5-1335U, 10 ядер</dd></div>
+          <div><dt>Оперативная память</dt><dd>16 ГБ DDR4</dd></div>
+          <div><dt>Накопитель</dt><dd>SSD 512 ГБ NVMe</dd></div>
+          <div><dt>Экран</dt><dd>15,6″ IPS, 1920×1080, 60 Гц</dd></div>
+          <div><dt>Видеокарта</dt><dd>Встроенная Intel Iris Xe</dd></div>
+          <div><dt>Операционная система</dt><dd>Без ОС</dd></div>
+          <div><dt>Вес</dt><dd>1,7 кг</dd></div>
+          <div><dt>Гарантия</dt><dd>24 месяца</dd></div>
+        </dl>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Магазин компьютерной техники</p>
+      <p><a href="tel:+74950000000">+7 (495) 000-00-00</a> · <a href="contacts.html">Контакты</a></p>
+    </div>
+  </footer>
+</body>
+</html>

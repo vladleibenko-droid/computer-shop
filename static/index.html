@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Магазин компьютерной техники: ноутбуки, мониторы, комплектующие.">
+  <title>Магазин компьютерной техники</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/server-home.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="Логотип магазина, переход на главную" width="48" height="48">
+      </a>
+      <nav aria-label="Основное меню">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="product.html">Товар</a></li>
+          <li><a href="compare.html">Сравнение</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li id="account-menu"><a href="auth.html">Вход / Регистрация</a></li>
+          <li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>Компьютерная техника для работы, учёбы и игр</h1>
+      <p>Магазин ноутбуков, мониторов и комплектующих. Каждая модель описана подробно, а до покупки её можно сравнить с соседними в одной таблице.</p>
+      <p><a class="btn" href="catalog.html">Открыть каталог</a> <a class="btn btn-alt" href="compare.html">Сравнить модели</a></p>
+    </section>
+    <section aria-labelledby="top-title">
+      <h2 id="top-title">Выбор покупателей</h2>
+      <ul class="grid" id="home-products">
+      <li>
+        <article class="card">
+          <img src="images/aurum15.webp" alt="Ноутбук Aurum 15 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=aurum15">Ноутбук Aurum 15</a></h3>
+          <p class="desc">15,6″ IPS, 16 ГБ, SSD 512 ГБ</p>
+          <p class="price">62 990 ₽</p>
+        </article>
+      </li>
+      <li>
+        <article class="card">
+          <img src="images/aurumair.jpg" alt="Ноутбук Aurum Air 13 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=aurumair">Ноутбук Aurum Air 13</a></h3>
+          <p class="desc">13,3″ OLED, 16 ГБ, SSD 1 ТБ</p>
+          <p class="price">74 990 ₽</p>
+        </article>
+      </li>
+      <li>
+        <article class="card">
+          <img src="images/vortex.jpg" alt="Игровой ноутбук Vortex 16 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=vortex">Игровой ноутбук Vortex 16</a></h3>
+          <p class="desc">16″ 165 Гц, RTX 4060, 32 ГБ</p>
+          <p class="price">119 990 ₽</p>
+        </article>
+      </li>
+      <li>
+        <article class="card">
+          <img src="images/nimbus.jpg" alt="Моноблок Nimbus 24 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=nimbus">Моноблок Nimbus 24</a></h3>
+          <p class="desc">23,8″ Full HD, Core i5, 16 ГБ</p>
+          <p class="price">69 990 ₽</p>
+        </article>
+      </li>
+      <li>
+        <article class="card">
+          <img src="images/coremini.jpg" alt="Системный блок Core Mini — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=coremini">Системный блок Core Mini</a></h3>
+          <p class="desc">Ryzen 5, 16 ГБ, SSD 512 ГБ</p>
+          <p class="price">44 990 ₽</p>
+        </article>
+      </li>
+      <li>
+        <article class="card">
+          <img src="images/lumen27.webp" alt="Монитор Lumen 27″ QHD — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html?id=lumen27">Монитор Lumen 27″ QHD</a></h3>
+          <p class="desc">27″ IPS, 2560×1440, 75 Гц</p>
+          <p class="price">21 990 ₽</p>
+        </article>
+      </li>
+      </ul>
+    </section>
+    <section aria-labelledby="why-title">
+      <h2 id="why-title">Почему выбирают нас</h2>
+      <ul class="facts">
+        <li><strong>Гарантия 2 года</strong> на всю технику</li>
+        <li><strong>Сравнение моделей</strong> по характеристикам</li>
+        <li><strong>Самовывоз за час</strong> из магазина</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Магазин компьютерной техники</p>
+      <p><a href="tel:+74950000000">+7 (495) 000-00-00</a> · <a href="contacts.html">Контакты</a></p>
+    </div>
+  </footer>
+</body>
+</html>

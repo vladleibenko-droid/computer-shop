@@ -1,0 +1,290 @@
+[
+  {
+    "id": "aurum15",
+    "name": "Ноутбук Aurum 15",
+    "category": "Ноутбуки",
+    "price": 62990,
+    "image": "images/aurum15.webp",
+    "description": "15,6″ IPS, 16 ГБ, SSD 512 ГБ",
+    "brand": "aurum",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": 16,
+    "specs": {
+      "Процессор": "Intel Core i5-1335U",
+      "Оперативная память": "16 ГБ DDR4",
+      "Накопитель": "SSD 512 ГБ",
+      "Экран": "15,6″ IPS, 60 Гц",
+      "Видеокарта": "Intel Iris Xe",
+      "Вес": "1,7 кг",
+      "Время работы": "до 9 ч"
+    }
+  },
+  {
+    "id": "aurumair",
+    "name": "Ноутбук Aurum Air 13",
+    "category": "Ноутбуки",
+    "price": 74990,
+    "image": "images/aurumair.jpg",
+    "description": "13,3″ OLED, 16 ГБ, SSD 1 ТБ",
+    "brand": "aurum",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": 16,
+    "specs": {
+      "Процессор": "Intel Core Ultra 7 155U",
+      "Оперативная память": "16 ГБ LPDDR5",
+      "Накопитель": "SSD 1 ТБ",
+      "Экран": "13,3″ OLED, 60 Гц",
+      "Видеокарта": "Intel Arc",
+      "Вес": "1,1 кг",
+      "Время работы": "до 14 ч"
+    }
+  },
+  {
+    "id": "vortex",
+    "name": "Игровой ноутбук Vortex 16",
+    "category": "Ноутбуки",
+    "price": 119990,
+    "image": "images/vortex.jpg",
+    "description": "16″ 165 Гц, RTX 4060, 32 ГБ",
+    "brand": "vortex",
+    "in_stock": false,
+    "on_sale": false,
+    "ram": 32,
+    "specs": {
+      "Процессор": "AMD Ryzen 7 7840HS",
+      "Оперативная память": "32 ГБ DDR5",
+      "Накопитель": "SSD 1 ТБ",
+      "Экран": "16″ IPS, 165 Гц",
+      "Видеокарта": "NVIDIA RTX 4060",
+      "Вес": "2,3 кг",
+      "Время работы": "до 5 ч"
+    }
+  },
+  {
+    "id": "nimbus",
+    "name": "Моноблок Nimbus 24",
+    "category": "Компьютеры",
+    "price": 69990,
+    "image": "images/nimbus.jpg",
+    "description": "23,8″ Full HD, Core i5, 16 ГБ",
+    "brand": "nimbus",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": 16,
+    "specs": {
+      "Процессор": "Intel Core i5-13420H",
+      "Оперативная память": "16 ГБ DDR4",
+      "Накопитель": "SSD 512 ГБ",
+      "Экран": "23,8″ IPS, 1920×1080",
+      "Вес": "5,4 кг",
+      "Гарантия": "24 месяца"
+    }
+  },
+  {
+    "id": "coremini",
+    "name": "Системный блок Core Mini",
+    "category": "Компьютеры",
+    "price": 44990,
+    "image": "images/coremini.jpg",
+    "description": "Ryzen 5, 16 ГБ, SSD 512 ГБ",
+    "brand": "core",
+    "in_stock": true,
+    "on_sale": true,
+    "ram": 16,
+    "specs": {
+      "Процессор": "AMD Ryzen 5 7600",
+      "Оперативная память": "16 ГБ DDR5",
+      "Накопитель": "SSD 512 ГБ",
+      "Видеокарта": "Встроенная AMD Radeon",
+      "Вес": "1,6 кг",
+      "Гарантия": "24 месяца"
+    }
+  },
+  {
+    "id": "lumen27",
+    "name": "Монитор Lumen 27″ QHD",
+    "category": "Мониторы",
+    "price": 21990,
+    "image": "images/lumen27.webp",
+    "description": "27″ IPS, 2560×1440, 75 Гц",
+    "brand": "lumen",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Диагональ": "27″",
+      "Матрица": "IPS",
+      "Разрешение": "2560×1440",
+      "Частота обновления": "75 Гц",
+      "Время отклика": "5 мс",
+      "Яркость": "300 кд/м²"
+    }
+  },
+  {
+    "id": "lumen24",
+    "name": "Монитор Lumen 24″ FHD",
+    "category": "Мониторы",
+    "price": 11490,
+    "image": "images/lumen24.webp",
+    "description": "23,8″ IPS, 1920×1080, 60 Гц",
+    "brand": "lumen",
+    "in_stock": true,
+    "on_sale": true,
+    "ram": null,
+    "specs": {
+      "Диагональ": "23,8″",
+      "Матрица": "IPS",
+      "Разрешение": "1920×1080",
+      "Частота обновления": "60 Гц",
+      "Время отклика": "5 мс",
+      "Яркость": "250 кд/м²"
+    }
+  },
+  {
+    "id": "keyra",
+    "name": "Клавиатура Keyra K2",
+    "category": "Периферия",
+    "price": 5490,
+    "image": "images/keyra.jpg",
+    "description": "Механическая, подсветка, USB-C",
+    "brand": "keyra",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Тип": "Механическая клавиатура",
+      "Подключение": "USB-C",
+      "Вес": "0,95 кг",
+      "Гарантия": "12 месяцев"
+    }
+  },
+  {
+    "id": "glide",
+    "name": "Мышь Glide M5",
+    "category": "Периферия",
+    "price": 2290,
+    "image": "images/glide.webp",
+    "description": "Беспроводная, 4000 dpi",
+    "brand": "glide",
+    "in_stock": true,
+    "on_sale": true,
+    "ram": null,
+    "specs": {
+      "Тип": "Беспроводная мышь",
+      "Подключение": "Bluetooth, 2,4 ГГц",
+      "Вес": "85 г",
+      "Гарантия": "12 месяцев"
+    }
+  },
+  {
+    "id": "fluxssd",
+    "name": "SSD Flux 1 ТБ",
+    "category": "Комплектующие",
+    "price": 7990,
+    "image": "images/fluxssd.webp",
+    "description": "NVMe M.2, чтение до 3500 МБ/с",
+    "brand": "flux",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Объём": "1 ТБ",
+      "Интерфейс": "PCIe 3.0 x4, NVMe",
+      "Скорость чтения": "до 3500 МБ/с",
+      "Гарантия": "36 месяцев"
+    }
+  },
+  {
+    "id": "echo",
+    "name": "Наушники Echo H3",
+    "category": "Периферия",
+    "price": 4190,
+    "image": "images/echo.webp",
+    "description": "Накладные, микрофон, Bluetooth 5.3",
+    "brand": "echo",
+    "in_stock": true,
+    "on_sale": true,
+    "ram": null,
+    "specs": {
+      "Тип": "Накладные наушники",
+      "Подключение": "Bluetooth 5.3, кабель",
+      "Вес": "240 г",
+      "Гарантия": "12 месяцев"
+    }
+  },
+  {
+    "id": "printo",
+    "name": "МФУ Printo L200",
+    "category": "Периферия",
+    "price": 15490,
+    "image": "images/printo.webp",
+    "description": "Лазерное, печать/скан/копия, Wi-Fi",
+    "brand": "printo",
+    "in_stock": false,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Тип": "Лазерное МФУ",
+      "Подключение": "Wi-Fi, USB",
+      "Вес": "9,5 кг",
+      "Гарантия": "12 месяцев"
+    }
+  },
+  {
+    "id": "link",
+    "name": "Wi-Fi роутер Link AX3000",
+    "category": "Сеть",
+    "price": 6290,
+    "image": "images/link.webp",
+    "description": "Wi-Fi 6, 4 порта 1 Гбит/с",
+    "brand": "link",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Стандарт Wi-Fi": "Wi-Fi 6 (802.11ax)",
+      "Скорость": "до 3000 Мбит/с",
+      "Порты": "4×LAN, 1×WAN",
+      "Гарантия": "24 месяца"
+    }
+  },
+  {
+    "id": "slate",
+    "name": "Планшет Slate 11",
+    "category": "Планшеты",
+    "price": 29990,
+    "image": "images/slate.webp",
+    "description": "11″ 2K, 8 ГБ, 256 ГБ",
+    "brand": "slate",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": 8,
+    "specs": {
+      "Экран": "11″ IPS, 2000×1200",
+      "Оперативная память": "8 ГБ",
+      "Встроенная память": "256 ГБ",
+      "Гарантия": "12 месяцев"
+    }
+  },
+  {
+    "id": "visioncam",
+    "name": "Веб-камера Link Vision FHD",
+    "category": "Периферия",
+    "price": 3890,
+    "image": "images/visioncam.webp",
+    "description": "Full HD 1080p, встроенный микрофон, USB",
+    "brand": "link",
+    "in_stock": true,
+    "on_sale": false,
+    "ram": null,
+    "specs": {
+      "Разрешение": "1920×1080 (Full HD)",
+      "Частота кадров": "30 кадров/с",
+      "Подключение": "USB 2.0",
+      "Микрофон": "Встроенный",
+      "Гарантия": "12 месяцев"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+# Caddy сам получает и продлевает сертификат Let's Encrypt для домена из .env
+# и перенаправляет обычные HTTP-запросы на HTTPS.
+{$DOMAIN} {
+	encode gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "same-origin"
+	}
+	reverse_proxy app:8000
+}

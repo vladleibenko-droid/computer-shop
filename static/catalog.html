@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Полный каталог компьютерной техники магазина компьютерной техники.">
+  <title>Каталог</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/forms.js" defer></script>
+  <script src="js/currency.js" defer></script>
+  <script src="js/server-catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="Логотип магазина, переход на главную" width="48" height="48">
+      </a>
+      <nav aria-label="Основное меню">
+        <ul class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="product.html">Товар</a></li>
+          <li><a href="compare.html">Сравнение</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li id="account-menu"><a href="auth.html">Вход / Регистрация</a></li>
+          <li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Каталог техники</h1>
+    <form action="#" class="tools" id="catalog-form">
+      <div class="search-row">
+        <input type="search" name="q" list="suggest" placeholder="Поиск по каталогу" aria-label="Поиск по товарам">
+        <button class="btn" type="submit">Найти</button>
+      </div>
+      <datalist id="suggest">
+        <option value="Ноутбук Aurum 15"><option value="Ноутбук Aurum Air 13"><option value="Игровой ноутбук Vortex 16">
+        <option value="Моноблок Nimbus 24"><option value="Системный блок Core Mini"><option value="Монитор Lumen 27″ QHD">
+        <option value="Монитор Lumen 24″ FHD"><option value="Клавиатура Keyra K2"><option value="Мышь Glide M5">
+        <option value="SSD Flux 1 ТБ"><option value="Наушники Echo H3"><option value="МФУ Printo L200">
+        <option value="Wi-Fi роутер Link AX3000"><option value="Планшет Slate 11"><option value="Веб-камера Link Vision FHD">
+      </datalist>
+
+      <details class="filters-box">
+        <summary>Фильтры и сортировка</summary>
+        <div class="filters-grid">
+          <div>
+            <label for="category">Категория</label>
+            <select id="category" name="category">
+              <option value="">Все категории</option><option>Ноутбуки</option><option>Компьютеры</option>
+              <option>Мониторы</option><option>Периферия</option><option>Комплектующие</option>
+              <option>Планшеты</option><option>Сеть</option>
+            </select>
+          </div>
+          <div>
+            <label for="sort">Сортировка</label>
+            <select id="sort" name="sort">
+              <option value="default">По умолчанию</option><option value="price-asc">Сначала недорогие</option>
+              <option value="price-desc">Сначала дорогие</option><option value="name">По названию</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>Цена, ₽</legend>
+            <div class="range">
+              <div><label for="pmin">От</label><input id="pmin" name="pmin" type="number" min="0" step="500" placeholder="0"></div>
+              <div><label for="pmax">До</label><input id="pmax" name="pmax" type="number" min="0" step="500" placeholder="120000"></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Наличие</legend>
+            <label class="check"><input type="checkbox" name="stock"> Только в наличии</label>
+            <label class="check"><input type="checkbox" name="sale"> Со скидкой</label>
+          </fieldset>
+          <fieldset>
+            <legend>Оперативная память</legend>
+            <label class="check"><input type="checkbox" name="ram" value="8"> 8 ГБ</label>
+            <label class="check"><input type="checkbox" name="ram" value="16"> 16 ГБ</label>
+            <label class="check"><input type="checkbox" name="ram" value="32"> 32 ГБ</label>
+          </fieldset>
+          <fieldset class="wide">
+            <legend>Производитель</legend>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="brand" value="aurum"> Aurum</label>
+              <label class="check"><input type="checkbox" name="brand" value="vortex"> Vortex</label>
+              <label class="check"><input type="checkbox" name="brand" value="nimbus"> Nimbus</label>
+              <label class="check"><input type="checkbox" name="brand" value="core"> Core</label>
+              <label class="check"><input type="checkbox" name="brand" value="lumen"> Lumen</label>
+              <label class="check"><input type="checkbox" name="brand" value="keyra"> Keyra</label>
+              <label class="check"><input type="checkbox" name="brand" value="glide"> Glide</label>
+              <label class="check"><input type="checkbox" name="brand" value="flux"> Flux</label>
+              <label class="check"><input type="checkbox" name="brand" value="echo"> Echo</label>
+              <label class="check"><input type="checkbox" name="brand" value="printo"> Printo</label>
+              <label class="check"><input type="checkbox" name="brand" value="link"> Link</label>
+              <label class="check"><input type="checkbox" name="brand" value="slate"> Slate</label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="filters-actions">
+          <button class="btn" type="submit">Применить</button>
+          <button class="btn btn-alt" type="reset">Сбросить</button>
+        </div>
+      </details>
+    </form>
+    <section aria-labelledby="list-title">
+      <h2 id="list-title" aria-live="polite">Найдено товаров: <span id="result-count">15</span></h2>
+        <div class="currency" hidden>
+          <label for="currency">Показывать цены в</label>
+          <select id="currency" name="currency">
+            <option value="RUB">рублях (₽)</option>
+            <option value="USD">долларах ($)</option>
+            <option value="EUR">евро (€)</option>
+            <option value="CNY">юанях (¥)</option>
+          </select>
+          <p id="rates-status" class="status" role="status"></p>
+          <button class="btn btn-alt" id="rates-retry" type="button" hidden>Повторить</button>
+        </div>
+        <p id="empty-message" class="empty" hidden>Ничего не найдено. Измените условия поиска или сбросьте фильтры.</p>
+      <ul class="grid" id="product-list">
+    <li data-name="Ноутбук Aurum 15" data-category="Ноутбуки" data-brand="aurum" data-price="62990" data-stock="true" data-sale="false" data-ram="16" data-order="0">
+        <article class="card">
+          <img src="images/aurum15.webp" alt="Ноутбук Aurum 15 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Ноутбук Aurum 15</a></h3>
+          <p class="desc">15,6″ IPS, 16 ГБ, SSD 512 ГБ</p>
+          <p class="price" data-price-rub="62990">62 990 ₽</p>
+        </article>
+      </li>
+    <li data-name="Ноутбук Aurum Air 13" data-category="Ноутбуки" data-brand="aurum" data-price="74990" data-stock="true" data-sale="false" data-ram="16" data-order="1">
+        <article class="card">
+          <img src="images/aurumair.jpg" alt="Ноутбук Aurum Air 13 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Ноутбук Aurum Air 13</a></h3>
+          <p class="desc">13,3″ OLED, 16 ГБ, SSD 1 ТБ</p>
+          <p class="price" data-price-rub="74990">74 990 ₽</p>
+        </article>
+      </li>
+    <li data-name="Игровой ноутбук Vortex 16" data-category="Ноутбуки" data-brand="vortex" data-price="119990" data-stock="false" data-sale="false" data-ram="32" data-order="2">
+        <article class="card">
+          <img src="images/vortex.jpg" alt="Игровой ноутбук Vortex 16 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Игровой ноутбук Vortex 16</a></h3>
+          <p class="desc">16″ 165 Гц, RTX 4060, 32 ГБ</p>
+          <p class="price" data-price-rub="119990">119 990 ₽</p>
+          <p><span class="badge badge-out">Нет в наличии</span></p>
+        </article>
+      </li>
+    <li data-name="Моноблок Nimbus 24" data-category="Компьютеры" data-brand="nimbus" data-price="69990" data-stock="true" data-sale="false" data-ram="16" data-order="3">
+        <article class="card">
+          <img src="images/nimbus.jpg" alt="Моноблок Nimbus 24 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Моноблок Nimbus 24</a></h3>
+          <p class="desc">23,8″ Full HD, Core i5, 16 ГБ</p>
+          <p class="price" data-price-rub="69990">69 990 ₽</p>
+        </article>
+      </li>
+    <li data-name="Системный блок Core Mini" data-category="Компьютеры" data-brand="core" data-price="44990" data-stock="true" data-sale="true" data-ram="16" data-order="4">
+        <article class="card">
+          <img src="images/coremini.jpg" alt="Системный блок Core Mini — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Системный блок Core Mini</a></h3>
+          <p class="desc">Ryzen 5, 16 ГБ, SSD 512 ГБ</p>
+          <p class="price" data-price-rub="44990">44 990 ₽</p>
+          <p><span class="badge">Скидка</span></p>
+        </article>
+      </li>
+    <li data-name="Монитор Lumen 27″ QHD" data-category="Мониторы" data-brand="lumen" data-price="21990" data-stock="true" data-sale="false" data-order="5">
+        <article class="card">
+          <img src="images/lumen27.webp" alt="Монитор Lumen 27″ QHD — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Монитор Lumen 27″ QHD</a></h3>
+          <p class="desc">27″ IPS, 2560×1440, 75 Гц</p>
+          <p class="price" data-price-rub="21990">21 990 ₽</p>
+        </article>
+      </li>
+    <li data-name="Монитор Lumen 24″ FHD" data-category="Мониторы" data-brand="lumen" data-price="11490" data-stock="true" data-sale="true" data-order="6">
+        <article class="card">
+          <img src="images/lumen24.webp" alt="Монитор Lumen 24″ FHD — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Монитор Lumen 24″ FHD</a></h3>
+          <p class="desc">23,8″ IPS, 1920×1080, 60 Гц</p>
+          <p class="price" data-price-rub="11490">11 490 ₽</p>
+          <p><span class="badge">Скидка</span></p>
+        </article>
+      </li>
+    <li data-name="Клавиатура Keyra K2" data-category="Периферия" data-brand="keyra" data-price="5490" data-stock="true" data-sale="false" data-order="7">
+        <article class="card">
+          <img src="images/keyra.jpg" alt="Клавиатура Keyra K2 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Клавиатура Keyra K2</a></h3>
+          <p class="desc">Механическая, подсветка, USB-C</p>
+          <p class="price" data-price-rub="5490">5 490 ₽</p>
+        </article>
+      </li>
+    <li data-name="Мышь Glide M5" data-category="Периферия" data-brand="glide" data-price="2290" data-stock="true" data-sale="true" data-order="8">
+        <article class="card">
+          <img src="images/glide.webp" alt="Мышь Glide M5 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Мышь Glide M5</a></h3>
+          <p class="desc">Беспроводная, 4000 dpi</p>
+          <p class="price" data-price-rub="2290">2 290 ₽</p>
+          <p><span class="badge">Скидка</span></p>
+        </article>
+      </li>
+    <li data-name="SSD Flux 1 ТБ" data-category="Комплектующие" data-brand="flux" data-price="7990" data-stock="true" data-sale="false" data-order="9">
+        <article class="card">
+          <img src="images/fluxssd.webp" alt="SSD Flux 1 ТБ — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">SSD Flux 1 ТБ</a></h3>
+          <p class="desc">NVMe M.2, чтение до 3500 МБ/с</p>
+          <p class="price" data-price-rub="7990">7 990 ₽</p>
+        </article>
+      </li>
+    <li data-name="Наушники Echo H3" data-category="Периферия" data-brand="echo" data-price="4190" data-stock="true" data-sale="true" data-order="10">
+        <article class="card">
+          <img src="images/echo.webp" alt="Наушники Echo H3 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Наушники Echo H3</a></h3>
+          <p class="desc">Накладные, микрофон, Bluetooth 5.3</p>
+          <p class="price" data-price-rub="4190">4 190 ₽</p>
+          <p><span class="badge">Скидка</span></p>
+        </article>
+      </li>
+    <li data-name="МФУ Printo L200" data-category="Периферия" data-brand="printo" data-price="15490" data-stock="false" data-sale="false" data-order="11">
+        <article class="card">
+          <img src="images/printo.webp" alt="МФУ Printo L200 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">МФУ Printo L200</a></h3>
+          <p class="desc">Лазерное, печать/скан/копия, Wi-Fi</p>
+          <p class="price" data-price-rub="15490">15 490 ₽</p>
+          <p><span class="badge badge-out">Нет в наличии</span></p>
+        </article>
+      </li>
+    <li data-name="Wi-Fi роутер Link AX3000" data-category="Сеть" data-brand="link" data-price="6290" data-stock="true" data-sale="false" data-order="12">
+        <article class="card">
+          <img src="images/link.webp" alt="Wi-Fi роутер Link AX3000 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Wi-Fi роутер Link AX3000</a></h3>
+          <p class="desc">Wi-Fi 6, 4 порта 1 Гбит/с</p>
+          <p class="price" data-price-rub="6290">6 290 ₽</p>
+        </article>
+      </li>
+    <li data-name="Планшет Slate 11" data-category="Планшеты" data-brand="slate" data-price="29990" data-stock="true" data-sale="false" data-ram="8" data-order="13">
+        <article class="card">
+          <img src="images/slate.webp" alt="Планшет Slate 11 — фото товара" width="400" height="300" loading="lazy">
+          <h3><a href="product.html">Планшет Slate 11</a></h3>
+          <p class="desc">11″ 2K, 8 ГБ, 256 ГБ</p>
+          <p class="price" data-price-rub="29990">29 990 ₽</p>
+        </article>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Магазин компьютерной техники</p>
+      <p><a href="tel:+74950000000">+7 (495) 000-00-00</a> · <a href="contacts.html">Контакты</a></p>
+    </div>
+  </footer>
+</body>
+</html>

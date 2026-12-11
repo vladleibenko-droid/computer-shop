@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Регистрация и вход в магазин компьютерной техники.">
+  <title>Вход и регистрация — Computer Shop</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp"><script src="js/theme.js"></script>
+  <link rel="stylesheet" href="style.css"><script src="js/api.js" defer></script><script src="js/auth.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="site-header"><div class="wrap header-row"><a class="brand" href="index.html"><img src="images/logo.webp" alt="Логотип магазина" width="48" height="48"></a>
+    <nav aria-label="Основное меню"><ul class="menu"><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="product.html">Товар</a></li><li><a href="compare.html">Сравнение</a></li><li><a href="contacts.html">Контакты</a></li><li id="account-menu"><a href="auth.html" aria-current="page">Вход / Регистрация</a></li><li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button></li></ul></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <h1>Личный кабинет</h1>
+    <p>Создайте аккаунт или войдите, чтобы сохранять список сравнения в базе данных.</p>
+    <div class="auth-grid" id="auth-forms">
+      <section class="card"><h2>Регистрация</h2>
+        <form id="register-form" class="feedback" novalidate>
+          <label for="reg-name">Имя</label><input id="reg-name" name="name" minlength="2" maxlength="80" required>
+          <label for="reg-email">Электронная почта</label><input id="reg-email" name="email" type="email" required>
+          <label for="reg-password">Пароль (не менее 8 символов)</label><input id="reg-password" name="password" type="password" minlength="8" required>
+          <button class="btn" type="submit">Зарегистрироваться</button>
+        </form><p id="register-status" class="status" role="status"></p>
+      </section>
+      <section class="card"><h2>Вход</h2>
+        <form id="login-form" class="feedback" novalidate>
+          <label for="login-email">Электронная почта</label><input id="login-email" name="email" type="email" required>
+          <label for="login-password">Пароль</label><input id="login-password" name="password" type="password" required>
+          <button class="btn" type="submit">Войти</button>
+        </form><p id="login-status" class="status" role="status"></p>
+      </section>
+    </div>
+    <section class="card" id="profile-panel" hidden><h2>Ваш профиль</h2><p id="profile-info"></p><h3>Мой список сравнения</h3><ul id="saved-comparisons"></ul></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><p>© 2026 Магазин компьютерной техники</p><p><a href="tel:+74950000000">+7 (495) 000-00-00</a> · <a href="contacts.html">Контакты</a></p></div></footer>
+</body></html>

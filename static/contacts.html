@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Адрес, телефон, режим работы и форма обратной связи магазина компьютерной техники.">
+  <title>Контакты</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.webp" alt="Логотип магазина, переход на главную" width="48" height="48">
+      </a>
+      <nav aria-label="Основное меню">
+        <ul class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="product.html">Товар</a></li>
+          <li><a href="compare.html">Сравнение</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+          <li id="account-menu"><a href="auth.html">Вход / Регистрация</a></li>
+          <li><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Контакты</h1>
+    <p class="slogan">Выбирайте технику, которая работает на вас.</p>
+    <section aria-labelledby="form-title">
+      <h2 id="form-title">Написать нам</h2>
+      <form action="#" class="feedback" id="contact-form">
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Электронная почта</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="msg">Сообщение</label>
+        <textarea id="msg" name="msg" rows="5" required></textarea>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+      <p id="contact-status" class="form-success" role="status" hidden></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-cols">
+      <section aria-labelledby="where-title">
+        <h2 id="where-title">Как нас найти</h2>
+        <address>
+          <p><strong>Адрес:</strong> г. Москва, ул. Электрозаводская, 27, стр. 1</p>
+          <p><strong>Телефон:</strong> <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+          <p><strong>Почта:</strong> <a href="mailto:hello@shop.example">hello@shop.example</a></p>
+        </address>
+      </section>
+      <section aria-labelledby="hours-title">
+        <h2 id="hours-title">Режим работы</h2>
+        <ul>
+          <li>Пн–Пт: 10:00–20:00</li>
+          <li>Сб–Вс: 11:00–18:00</li>
+        </ul>
+      </section>
+    </div>
+    <div class="wrap">
+      <p class="copy">© 2026 Магазин компьютерной техники</p>
+    </div>
+  </footer>
+</body>
+</html>
