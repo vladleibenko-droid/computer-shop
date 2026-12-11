@@ -7,7 +7,7 @@ function renderServerProducts(items) {
     <article class="card"><img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)} — фото товара" width="400" height="300" loading="lazy">
     <h3><a href="product.html?id=${encodeURIComponent(p.id)}">${escapeHtml(p.name)}</a></h3><p class="desc">${escapeHtml(p.description)}</p>
     <p class="price" data-price-rub="${p.price}">${money(p.price)}</p>${p.on_sale?'<p><span class="badge">Скидка</span></p>':''}${p.in_stock?'':'<p><span class="badge badge-out">Нет в наличии</span></p>'}
-    <button class="btn btn-alt add-compare" data-id="${escapeHtml(p.id)}" type="button">В мой список сравнения</button></article></li>`).join("");
+    <div class="card-actions"><button class="btn btn-alt add-compare" data-id="${escapeHtml(p.id)}" type="button">В мой список сравнения</button></div></article></li>`).join("");
   document.getElementById("result-count").textContent = items.length;
   document.getElementById("empty-message").hidden = items.length !== 0;
   document.querySelectorAll(".add-compare").forEach(button => button.addEventListener("click", async () => {
